@@ -6,9 +6,9 @@ A developer tool for defining mock API endpoints and testing integrations before
 
 Frontend and integration work often waits on unfinished, unstable, or third-party APIs. A local mock server removes that bottleneck by returning predictable responses from developer-defined routes.
 
-## Demo
 
-Screenshot placeholder: `docs/screenshots/api-mock-server-generator.png`
+
+
 
 ## Features
 
